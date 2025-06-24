@@ -1,5 +1,14 @@
 # Contents:
-1. Steel
+1. Alloy Furnace
+2. Steel
+
+## Alloy Furnace
+* Crafted from 5 iron, a furnace, and 3 brick blocks - same shape as a blast furnace.
+* Requires sand/gravel to fill the 'slag meter' - 32 blocks fill the meter, allowing 64 smelt operations.
+* Runs on burnable fuels or electricity.
+* User inputs two ingredients, receives one ingot of the resulting alloy.
 
 ## Steel
 * Steel textures are taken from iron (ingot/block), with -100% brightness and -35% contrast in Paint.NET.
+* Steel ingots are made by smelting iron ingots in an alloy furnace.
+* 1 iron ingot + 1 coal powder = 1 steel ingot.
