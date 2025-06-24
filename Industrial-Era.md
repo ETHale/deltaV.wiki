@@ -5,7 +5,7 @@
 ## Alloy Furnace
 * Crafted from 5 iron, a furnace, and 3 brick blocks - same shape as a blast furnace.
 * Requires sand/gravel to fill the 'slag meter' - 32 blocks fill the meter, allowing 64 smelt operations.
-* Runs on burnable fuels.
+* Runs on standard Minecraft consumable fuels.
 * User inputs two ingredients, receives one ingot of the resulting alloy.
 
 ## Steel
