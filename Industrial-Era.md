@@ -6,7 +6,7 @@
 * Crafted from 5 iron, a furnace, and 3 brick blocks - same shape as a blast furnace.
 * Requires sand/gravel to fill the 'slag meter' - 32 blocks fill the meter, allowing 64 smelt operations.
 * Runs on standard Minecraft consumable fuels.
-* User inputs two ingredients, receives one ingot of the resulting alloy.
+* User inputs 2-4 ingredients, receives one ingot of the resulting alloy.
 
 ## Steel
 * Steel textures are taken from iron (ingot/block), with -100% brightness and -35% contrast in Paint.NET.
