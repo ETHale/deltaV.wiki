@@ -15,3 +15,4 @@
 
 ## Additional Ores
 * Zinc textures are taken from diamond (ore/block) with 50 saturation and 70 lightness.
+  - 1 zinc + 1 copper = 8 solder (alloy furnace).
