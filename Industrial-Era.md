@@ -11,7 +11,7 @@
 ## Steel
 * Steel textures are taken from iron (ingot/block), with -100% brightness and -35% contrast in Paint.NET.
 * Steel ingots are made by smelting iron ingots in an alloy furnace.
-* 1 iron ingot + 1 coal powder = 1 steel ingot.
+  - 1 iron ingot + 1 coal powder = 1 steel ingot.
 
 ## Additional Ores
 * Zinc textures are taken from diamond (ore/block) with 50 saturation and 70 lightness.
