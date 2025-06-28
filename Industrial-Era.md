@@ -15,4 +15,5 @@
 
 ## Additional Ores
 * Zinc textures are taken from diamond (ore/block) with 50 saturation and 70 lightness.
+  - Zinc ingot is a gold ingot with 180 hue, 20 saturation and 30 lightness.
   - 1 zinc + 1 copper = 8 solder (alloy furnace).
