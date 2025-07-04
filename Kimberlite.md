@@ -7,6 +7,7 @@ A cave generation that is spawned in about 1 in every 110 (not sure how often th
 * Its radius increases by: `0.1 + (random float * 0.015)` - this is floored each level
 * It has added noise around the edges to make it feel more natural 
 * It will start placing incomplete levels when its health < 15. At this point, it will start fizzling out, biasing the edges (placing more blocks at the edge)
+* Each level is shifted on the x and  z axis very slightly
 
 As it goes up it will replace the following blocks:
 * Any stone/Carver replaceable will be replaced with Kimberlite 
