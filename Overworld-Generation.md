@@ -31,4 +31,5 @@ Molten bedrock works much the same as magma, except like bedrock, it cannot be b
 
 # Hot Springs
 ## Silica
-Made from the sand textures, with a saturation of 10, lightness of 22. Followed by a Gaussian Blur of radius 1.5, Gamma Boost 0, and quality 1. The sandstone textures are a but more hands-on
+Made from the sand textures, with a saturation of 10, lightness of 22. Followed by a Gaussian Blur of radius 1.5, Gamma Boost 0, and quality 1.
+Comes in sand and sandstone forms.
