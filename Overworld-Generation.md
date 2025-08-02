@@ -28,3 +28,7 @@ As it goes up, it will replace the following blocks:
 
 # Molten Bedrock
 Molten bedrock works much the same as magma, except like bedrock, it cannot be broken and is immune to blast damage. It will create a bubble column and hurt you if you walk on it without crouching. However, it does 2 damage and sets you on fire for 3 seconds. 
+
+# Hot Springs
+## Silica
+Made from the sand textures, with a saturation of 10, lightness of 22. Followed by a Gaussian Blur of radius 1.5, Gamma Boost 0, and quality 1. The sandstone textures are a but more hands-on
