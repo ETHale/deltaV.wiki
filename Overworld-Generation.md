@@ -27,9 +27,10 @@ As it goes up, it will replace the following blocks:
 * At any other layer, there is a 0.15% chance that a kimberlite block is instead kimberlite coal ore.
 
 # Molten Bedrock
-Molten bedrock works much the same as magma, except like bedrock, it cannot be broken and is immune to blast damage. It will create a bubble column and hurt you if you walk on it without crouching. However, it does 2 damage and sets you on fire for 3 seconds. 
+Molten bedrock works much the same as magma, except that, like bedrock, it cannot be broken and is immune to blast damage. It will create a bubble column and hurt you if you walk on it without crouching. However, it does 2 damage and sets you on fire for 3 seconds. 
 
 # Hot Springs
+A noise function is applied to the entire world, the inner workings of which are too complicated to explain here, but it should form an occasional pool. These pools follow the world terrain and form rims carving out the pool below them. 
 ## Silica
 Made from the sand textures, with a saturation of 10, lightness of 22. Followed by a Gaussian Blur of radius 1.5, Gamma Boost 0, and quality 1.
 Comes in sand and sandstone forms.
