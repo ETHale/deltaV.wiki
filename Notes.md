@@ -1,4 +1,10 @@
+# Main design decisions
+1. Machines should do one thing
+2. 'Earth' should feel like Minecraft 
+3. Planets should have meaningful progression
+
 # Industry / Space 
+## Ideas
 * Modular power armour
 * Oil
 * The man with his 'gift'
@@ -19,10 +25,18 @@ Key resources:
 
 # Mechanics
 ## Power
-Expand redstone or do our own thing
-Big reactors
+Classic power system used by the machine/factory mods
+Cables, generators, batteries, etc 
+
 ## Fluids 
-Fluid management
+Fluid management with pipes, pumps, etc
+Crafting recipes may include fluids
+
+## Heat
+Much like power is transferred between blocks 
+Used in recipes like a power/fuel requirement
+Will have machines that generate heat
+
 ## Space travel
 Rockets to go up and down from planets to build a bigger spaceship in space - can do fun oxygen checks and the like
 
