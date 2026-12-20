@@ -1,17 +1,21 @@
 # Contents:
 1. Alloy Furnace
 2. Steel
+3. Additional Ores
 
 ## Alloy Furnace
-* Crafted from 5 iron, a furnace, and 3 brick blocks - same shape as a blast furnace.
-* Requires sand/gravel to fill the 'slag meter' - 32 blocks fill the meter, allowing 64 smelt operations.
-* Runs on standard Minecraft consumable fuels.
-* User inputs 2-4 ingredients, receives one ingot of the resulting alloy.
+* Requires 5 iron ingots, 1 furnace, 3 bricks blocks.
+<img width="338" height="338" alt="image" src="https://github.com/user-attachments/assets/6f9a5e9d-18f1-4249-8470-6f61db8640ad" />
+
+* Runs on standard Minecraft consumable fuels - 8 items per coal.
+* 2 inputs, 1 output. (3-4 inputs planned feature)
+* Hopper interaction matches existing furnaces - inputs in the top, fuel in the side, outputs from the bottom.
+* _Requires sand/gravel to fill the 'slag meter' - 32 blocks fill the meter, allowing 64 smelt operations._ (Planned feature)
 
 ## Steel
 * Steel textures are taken from iron (ingot/block), with -100% brightness and -35% contrast in Paint.NET.
 * Steel ingots are made by smelting iron ingots in an alloy furnace.
-  - 1 iron ingot + 1 coal powder = 1 steel ingot.
+  - 1 iron ingot + 1 coal = 1 steel ingot.
 
 ## Additional Ores
 * Zinc
